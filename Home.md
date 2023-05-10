@@ -9,4 +9,4 @@ Sonarqube első analízis eredményei [itt ](https://sonarcloud.io/summary/overa
 
 A sonarcloud implementálását nem lokális formában, hanem githubon keresztül végeztem el. A hozzá tartozó commit és [issue ](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/issues/11)megtalálható a closed issuesban.
 
-
+[Itt ](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/issues/13)van az Issue a hibák javításához.
