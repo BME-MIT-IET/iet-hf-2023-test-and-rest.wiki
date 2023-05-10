@@ -26,3 +26,14 @@ Megjegyzéseim/hibák:
 * Egész [switch ](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L219)lehetne egy method.
 * [Nem mond semmit a függvény neve.](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L261)
 * [Szintén nem mond semmit a függvény neve.](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L276)
+* [Sortörés, formázás.](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L292)
+* [Túl nagy metódus](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L319)
+* [InstanceOf használata ??? (ez nem volt tiltott a hfben? xD)](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L370)
+* [Castolás bármilyen check nélkül, mi van ha exceptiont dob?](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L403)
+* [Castolás bármilyen check nélkül](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L437)
+* [assert használata](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L522)
+* [Sortörés](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L751)
+* [Sortörés](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/97cd210feaff0cbd147e17cb04d80ad991039703/src/components/utils/Game.java#L906)
+
+
+Az elemzés a teljesség igénye nélkül készült, több mint 1000soros kódot review-zni rengeteg munka lenne jól.
