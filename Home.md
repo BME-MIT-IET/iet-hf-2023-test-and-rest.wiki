@@ -46,4 +46,44 @@ Az elemzés a teljesség igénye nélkül készült, több mint 1000soros kódot
 
 ### Manuális tesztek
 
+Manuális teszt tervek:
+* Játék indítása
+* Felhasználó hozzáadása
+* Tapogatás
+* Lépés
+
+
+Tesztek:
+
+**Játék indítása**
+
+A program futtatásakor egy ablak jelenik meg "BRAINDEAD" felirattal, és 2 gombbal amelyeken a "Start Game" és "Exit" jelenik meg.
+ * Exit megnyomása esetén a program kilép.
+ * Start game megnyomása esetén át leszünk irányítva a SetupPlayers page-re.
+
+**Felhasználó hozzáadása**
+
+Mikor elérkezünk a SetupPlayers page-re ott az input field jelenik meg amely "[name]" feliratot tartalmazza, mellette pedig egy add gomb található.
+Mikor rányomunk változtatás nélkül az Add gombra nem történik hozzáadás, viszont mikor változtatjuk a bemenetet és addoljuk a játékost akkor megjelenik az input mező alatt a hozzáadott játékos.
+![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/db8a2bca-a616-49fe-87f6-92273e5d3405)
+
+A start game megnyomására nem történik reakció egészen addig ameddig legalább két játékos hozzá nem lett adva a játékosokhoz.
+
+A startgame-re nyomva megjelenik a játéktábla:
+![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/87e51d39-0bb1-4122-a977-d67b787118fd)
+
+**Tapogatás**
+
+Tapogatásra a felhasználó felületen a touch gomb megnyomásával van lehetőség.
+
+* Amennyiben nem található semmi a mezőn egy üzenet jelenik meg:
+![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/83a9f1ae-3a6c-4588-848b-025afbb9673d)
+* Amennyiben sikeresen felvettünk valamit külön ablakban megjelenik az item és a move gomb inaktívvá vállik:
+![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/5ee91099-4f03-47ca-b989-60814961ab37)
+
+**Lépés**
+
+Lépés a felhasználói felületen a move gomb megnyomásával tehető meg.
+A lépés mindössze egy random szomszédos mezőre helyezi a játékost és inaktívvá teszi a gombot, hiszen körönként csak egyszer léphetünk.
+
 
