@@ -79,7 +79,6 @@ Tapogatásra a felhasználó felületen a touch gomb megnyomásával van lehető
 * Amennyiben nem található semmi a mezőn egy üzenet jelenik meg:
 ![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/83a9f1ae-3a6c-4588-848b-025afbb9673d)
 * Amennyiben sikeresen felvettünk valamit külön ablakban megjelenik az item és a move gomb inaktívvá vállik:
-![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/5ee91099-4f03-47ca-b989-60814961ab37)
 ![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/80cf063d-eafe-454d-99d6-f605a02f37f0)
 
 
