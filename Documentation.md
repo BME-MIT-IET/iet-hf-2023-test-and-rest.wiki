@@ -54,7 +54,7 @@ Manuális teszt tervek:
 
 
 #### **Tesztek**:
-**Id **: 1
+**Id**: 1
 
 **Test case**:**Játék indítása**
 
