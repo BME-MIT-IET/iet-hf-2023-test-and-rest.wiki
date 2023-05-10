@@ -54,12 +54,20 @@ Manuális teszt tervek:
 
 
 Tesztek:
-
-**Játék indítása**
+Id : 1
+Test case:**Játék indítása**
+Testing steps:
+* Program futtatása
+* Exit megnyomása
+* Start game megnyomása
+Status: passed
+Actual result:
 
 A program futtatásakor egy ablak jelenik meg "BRAINDEAD" felirattal, és 2 gombbal amelyeken a "Start Game" és "Exit" jelenik meg.
  * Exit megnyomása esetén a program kilép.
  * Start game megnyomása esetén át leszünk irányítva a SetupPlayers page-re.
+
+Comment: ---
 
 **Felhasználó hozzáadása**
 
