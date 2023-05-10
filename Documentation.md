@@ -88,3 +88,4 @@ Lépés a felhasználói felületen a move gomb megnyomásával tehető meg.
 A lépés mindössze egy random szomszédos mezőre helyezi a játékost és inaktívvá teszi a gombot, hiszen körönként csak egyszer léphetünk.
 
 
+
