@@ -42,3 +42,9 @@ Megjegyzéseim/hibák:
 
 
 Az elemzés a teljesség igénye nélkül készült, több mint 1000soros kódot review-zni rengeteg munka lenne jól.
+
+## Termék/felhasználó fókusz
+
+### Manuális tesztek
+
+
