@@ -11,6 +11,11 @@ A sonarcloud implementálását nem lokális formában, hanem githubon keresztü
 
 [Itt ](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/issues/13)van az Issue a hibák javításához.
 
+A hibák javítása után eltűntek a bugok:
+
+![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/6b4bab8c-69e7-41e3-aebc-89f8f8afa3de)
+
+
 Manuális github átvizsgáláshoz a [Game.java](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/main/src/components/utils/Game.java) file-t választottam. 
 
 Megjegyzéseim/hibák:
