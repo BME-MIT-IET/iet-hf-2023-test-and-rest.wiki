@@ -56,8 +56,7 @@ Manuális teszt tervek:
 | ID | Test Case | Testing Steps | Expected Result | Status | Actual Result | Comments |
 |--- | --- | --- | --- | --- | --- | --- |
 | 1 | Login | 1. Open the login page. 2. Enter valid credentials. 3. Click on the login button. | User is logged in successfully. | Passed | N/A | N/A |
-| 2 | Craftolás megfelelő mennyiséggel | 1. Craft gomb lenyomása 2. Kiválasztás hogy mit készítsünk el.| Látjuk az elkészült varázslatott. | Passed | Elkészült varázslat:
-![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/024750b6-6c6c-4060-bd1c-e5fbd95b4151)
+| 2 | Craftolás megfelelő mennyiséggel | 1. Craft gomb lenyomása 2. Kiválasztás hogy mit készítsünk el.| Látjuk az elkészült varázslatott. | Passed | Elkészült varázslat: ![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/024750b6-6c6c-4060-bd1c-e5fbd95b4151)
 |  |  |  |  |  |
 
 #### **Tesztek**:
