@@ -56,9 +56,7 @@ Manuális teszt tervek:
 | ID | Test Case | Testing Steps | Expected Result | Status | Actual Result | Comments |
 |--- | --- | --- | --- | --- | --- | --- |
 | 1 | Login | 1. Open the login page. 2. Enter valid credentials. 3. Click on the login button. | User is logged in successfully. | Passed | N/A | N/A |
-| 2 | Registration | 1. Open the registration page. 2. Fill out all required fields. 3. Click on the submit button. | User is registered successfully. | Passed | N/A | N/A |
-| 3 | Add Item to Cart | 1. Login to the website. 2. Browse items and select one. 3. Add it to the cart. | Item is added to the cart successfully. | Passed |
-|  |  |  | | |
+|  |  |  |  |  |
 
 #### **Tesztek**:
 **Id**: 1
