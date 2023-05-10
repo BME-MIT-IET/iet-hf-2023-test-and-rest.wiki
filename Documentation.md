@@ -57,6 +57,8 @@ Manuális teszt tervek:
 |--- | --- | --- | --- | --- | --- | --- |
 | 1 | Login | 1. Open the login page. 2. Enter valid credentials. 3. Click on the login button. | User is logged in successfully. | Passed | N/A | N/A |
 | 2 | Craftolás megfelelő mennyiséggel | 1. Craft gomb lenyomása 2. Kiválasztás hogy mit készítsünk el.| Látjuk az elkészült varázslatott. | Passed | Elkészült varázslat: ![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/024750b6-6c6c-4060-bd1c-e5fbd95b4151)
+| 3 | Varázslat felhasználása magadra | 1. Crafted fülön varázslat megnyomása 2. Kiválasztás, hogy saját magunkra kenjük | Látjuk az Active fülön a magunkra kent varázslatott | Passed | Magunkra kent varázslat: ![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/e0afff85-c3bf-41f1-88cb-82fc5f8d5c03)
+
 |  |  |  |  |  |
 
 #### **Tesztek**:
