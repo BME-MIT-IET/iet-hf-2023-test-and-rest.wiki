@@ -41,6 +41,7 @@ Megjegyzéseim/hibák:
 
 
 Az elemzés a teljesség igénye nélkül készült, több mint 1000soros kódot review-zni rengeteg munka lenne jól.
+A javításokat elvégeztem +220 sor módosítása után, ezzel **növelve az elkészült kód minőségét** a tesztek segítségével.
 
 ## Termék/felhasználó fókusz
 
