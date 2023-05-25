@@ -61,10 +61,8 @@ Manuális teszt tervek:
 | 4 | Játék megnyerése | 1. Move, míg lila mezőre nem érünk 2. Lila mezőn Touch 3.Majd a recept megtanulása 4. Folytatás előrről, míg az összes Lila mezőn nem jártunk | Winner felíratt látható a megfelelő játékosnál | Passed | Winner felirat: ![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/53efe6bf-fb51-4577-ab9f-b6d44f903858)
 | 5 | Játékosok hozzáadása | A setup players oldalon 'add' gombra nyomva név megváltoztatása nélkül.  | Nem történik semmi | Passed | 
 ![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/98bd5981-7b5a-4a3b-8952-b1b70bf99d68)
- |  |
 | 6 | Játékosok hozzáadása | A setup players oldalon 'add' gombra nyomva név megváltoztatásával. | Megjelenik a név a játékosok között | Passed | 
 ![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/b5175d54-0cc7-4629-a251-ebb41154a47a)
- |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
