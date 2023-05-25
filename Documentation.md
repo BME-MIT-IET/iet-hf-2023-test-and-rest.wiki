@@ -69,65 +69,12 @@ Manuális teszt tervek:
 | 12 | Nyersanyag felvétele | Tapogatás után a megjelent nyersanyagra kattintunk. | A nyersanyag hozzáadódik az eszköztárunkhoz | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/c4a22ba6-2a80-4b8f-88b6-eb832f9f88bf)
 | 13 | Craft gomb nyomása | Kevés nyersanyag esetén megnyomjuk a craft gombot. | Megjelenik a nem lehet craftolni ablak. | Passed | ![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/376799d8-1552-4934-9a5b-f2064820ac4d)
 | 14 | Eszköztár megnézése 1 | Rákattintunk a Material mezőre | Megjelennek a nyersanyagok | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/391f3029-e1ea-4fd5-ad02-f16b6c4ac738)
-| 15 | Eszköztár megnézése 2 | Rákattintunk a Gear mezőre | Megjelennek a felszerelések (ha vannak) | Passed |
-![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/dddddb85-3f62-4cf6-8ddb-5d5beebc1249)
+| 15 | Eszköztár megnézése 2 | Rákattintunk a Gear mezőre | Megjelennek a felszerelések (ha vannak) | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/dddddb85-3f62-4cf6-8ddb-5d5beebc1249)
 | 16 | Eszköztár megnézése 3 | Rákattintunk a Crafted mezőre | Megjelenneka  crafted itemek (ha vannak) | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/903d77df-442a-4b71-8644-b8adb4d75f0c)
 | 17 | Eszköztár megnézése 4 | Rákattintunk az Active mezőre | Megjelennek az aktív hatások (ha vannak) | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/6c4e3359-45c9-453c-a775-2c68d3b144cf)
 | 18 | Kör továbbadása | Játék menet során Pass gomb megnyomása | A következő karakter lesz aktív, megváltozik a current player neve és az alakja és színe a bábúnak a jobb oldali panelen. | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/4b2e5231-f7d8-4c13-87bd-782cf5305bb3)
-
+| 19 | Rablás egy mezőn álló játékosokkal | Játék közben rányomunk a Rob gombra úgy hogy egy másik karakter is a mezőn áll. | Megjelenik a rablás sikerességét leíró üzenet. | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/2802fb0f-e88e-4959-be95-b5d6a97895bc)
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
-|  |  |  |  |  |
-
-
-
-#### **Tesztek**:
-**Id**: 1
-
-**Test case**:**Játék indítása**
-
-**Testing steps**:
-* Program futtatása
-* Exit megnyomása
-* Start game megnyomása
-
-**Status**: passed
-
-**Actual result**:
-
-A program futtatásakor egy ablak jelenik meg "BRAINDEAD" felirattal, és 2 gombbal amelyeken a "Start Game" és "Exit" jelenik meg.
- * Exit megnyomása esetén a program kilép.
- * Start game megnyomása esetén át leszünk irányítva a SetupPlayers page-re.
-
-**Comment**: ---
-
-**Felhasználó hozzáadása**
-
-Mikor elérkezünk a SetupPlayers page-re ott az input field jelenik meg amely "[name]" feliratot tartalmazza, mellette pedig egy add gomb található.
-Mikor rányomunk változtatás nélkül az Add gombra nem történik hozzáadás, viszont mikor változtatjuk a bemenetet és addoljuk a játékost akkor megjelenik az input mező alatt a hozzáadott játékos.
-![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/db8a2bca-a616-49fe-87f6-92273e5d3405)
-
-A start game megnyomására nem történik reakció egészen addig ameddig legalább két játékos hozzá nem lett adva a játékosokhoz.
-
-A startgame-re nyomva megjelenik a játéktábla:
-![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/87e51d39-0bb1-4122-a977-d67b787118fd)
-
-**Tapogatás**
-
-Tapogatásra a felhasználó felületen a touch gomb megnyomásával van lehetőség.
-
-* Amennyiben nem található semmi a mezőn egy üzenet jelenik meg:
-![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/83a9f1ae-3a6c-4588-848b-025afbb9673d)
-* Amennyiben sikeresen felvettünk valamit külön ablakban megjelenik az item és a move gomb inaktívvá vállik:
-![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/80cf063d-eafe-454d-99d6-f605a02f37f0)
-
-
-**Lépés**
-
-Lépés a felhasználói felületen a move gomb megnyomásával tehető meg.
-A lépés mindössze egy random szomszédos mezőre helyezi a játékost és inaktívvá teszi a gombot, hiszen körönként csak egyszer léphetünk.
-
-
-
