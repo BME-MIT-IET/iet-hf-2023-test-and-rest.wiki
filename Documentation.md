@@ -59,21 +59,22 @@ Manuális teszt tervek:
 | 2 | Craftolás megfelelő mennyiséggel | 1. Craft gomb lenyomása 2. Kiválasztás hogy mit készítsünk el.| Látjuk az elkészült varázslatott. | Passed | Elkészült varázslat: ![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/024750b6-6c6c-4060-bd1c-e5fbd95b4151)
 | 3 | Varázslat felhasználása magadra | 1. Crafted fülön varázslat megnyomása 2. Kiválasztás, hogy saját magunkra kenjük | Látjuk az Active fülön a magunkra kent varázslatott | Passed | Magunkra kent varázslat: ![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/e0afff85-c3bf-41f1-88cb-82fc5f8d5c03)
 | 4 | Játék megnyerése | 1. Move, míg lila mezőre nem érünk 2. Lila mezőn Touch 3.Majd a recept megtanulása 4. Folytatás előrről, míg az összes Lila mezőn nem jártunk | Winner felíratt látható a megfelelő játékosnál | Passed | Winner felirat: ![image](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/53efe6bf-fb51-4577-ab9f-b6d44f903858)
-| 5 | Játékosok hozzáadása | A setup players oldalon 'add' gombra nyomva név megváltoztatása nélkül.  | Nem történik semmi | Passed | 
-![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/98bd5981-7b5a-4a3b-8952-b1b70bf99d68)
-| 6 | Játékosok hozzáadása | A setup players oldalon 'add' gombra nyomva név megváltoztatásával. | Megjelenik a név a játékosok között | Passed | 
-![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/b5175d54-0cc7-4629-a251-ebb41154a47a)
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| 5 | Játékosok hozzáadása | A setup players oldalon 'add' gombra nyomva név megváltoztatása nélkül.  | Nem történik semmi | Passed | ![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/98bd5981-7b5a-4a3b-8952-b1b70bf99d68)
+| 6 | Játék játék indítása karakterek hozzáadása után kevés karakterrel| Menyomjuk a start game gombot karakterek hozzáadása nélkül, megnyomjuk a start game gombot 1 karakter hozzádása után.  | Nem történik semmi | Passed | ![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/98bd5981-7b5a-4a3b-8952-b1b70bf99d68)
+| 7 | Játékosok hozzáadása | A setup players oldalon 'add' gombra nyomva név megváltoztatásával. | Megjelenik a név a játékosok között | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/b5175d54-0cc7-4629-a251-ebb41154a47a)
+| 8 | Játék játék indítása karakterek hozzáadása után | Karaktereket hozzáadása után rányomunk a start game-re. | Átirányít minket a játék oldalára. | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/1a9629d4-3a4c-4cf2-aaaf-8a13a2b2b1b9)
+| 9 | Lépés | A játék menete folyamán megnyomjuk a move gombot. | A move gomb inaktívvá válik és átkerül a karakter egy másik mezőre. | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/1ee1ec04-b254-44d6-b2f1-5522788aa2bb)
+| 10 | Lopás különböző mezőn | Játék folyamán ha a karakterünk egyedül van a mezőn, a rob gombot nyomjuk meg. | Megjelenik a nincs kit kirabolni felirat | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/d0ac5f93-7520-429b-b405-e0b1144b0491)
+| 11 | Tapogatás | Játék közben touch gombra nyomunka | Megjelenik a mezőn lévő nyersanyag egy külön ablakon. | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/ad39e95a-9082-4737-acf0-258690371b43)
+| 12 | Nyersanyag felvétele | Tapogatás után a megjelent nyersanyagra kattintunk. | A nyersanyag hozzáadódik az eszköztárunkhoz | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/c4a22ba6-2a80-4b8f-88b6-eb832f9f88bf)
+| 13 | Craft gomb nyomása | Kevés nyersanyag esetén megnyomjuk a craft gombot. | Megjelenik a nem lehet craftolni ablak. | Passed | ![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/376799d8-1552-4934-9a5b-f2064820ac4d)
+| 14 | Eszköztár megnézése 1 | Rákattintunk a Material mezőre | Megjelennek a nyersanyagok | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/391f3029-e1ea-4fd5-ad02-f16b6c4ac738)
+| 15 | Eszköztár megnézése 2 | Rákattintunk a Gear mezőre | Megjelennek a felszerelések (ha vannak) | Passed |
+![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/dddddb85-3f62-4cf6-8ddb-5d5beebc1249)
+| 16 | Eszköztár megnézése 3 | Rákattintunk a Crafted mezőre | Megjelenneka  crafted itemek (ha vannak) | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/903d77df-442a-4b71-8644-b8adb4d75f0c)
+| 17 | Eszköztár megnézése 4 | Rákattintunk az Active mezőre | Megjelennek az aktív hatások (ha vannak) | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/6c4e3359-45c9-453c-a775-2c68d3b144cf)
+| 18 | Kör továbbadása | Játék menet során Pass gomb megnyomása | A következő karakter lesz aktív, megváltozik a current player neve és az alakja és színe a bábúnak a jobb oldali panelen. | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/4b2e5231-f7d8-4c13-87bd-782cf5305bb3)
+
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
