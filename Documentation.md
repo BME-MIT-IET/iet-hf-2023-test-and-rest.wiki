@@ -42,7 +42,8 @@ Megjegyzéseim/hibák:
 
 Az elemzés a teljesség igénye nélkül készült, több mint 1000soros kódot review-zni rengeteg munka lenne jól.
 A javításokat elvégeztem +220 sor módosítása után, ezzel **növelve az elkészült kód minőségét** a tesztek segítségével.
-
+[Pull request hozzá
+](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/pull/22)
 ## Termék/felhasználó fókusz
 
 ### Manuális tesztek
