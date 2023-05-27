@@ -23,8 +23,27 @@ Az ablak fix méretű, nem állítható, és ráadásul az is zavaró, hogy nem 
 #### Javaslat
 Az ablak mérete legyen állítható, és a vezérlők és a szöveg mérete skálázódjon az ablak nagyításával.
 
-### asd
+### Játék beállításai
+#### Tapasztalat
+Az ablak a főmenühöz hasonlóan nem állítható méretű. A szoftver kevés visszajelzést ad. Nem egyértelmű, hogy hány játékost lehet felvenni. 0 felvett játékos esetén csak egyszerűen nem indul a játék, de nem ad hibajelzést. Két azonos játékosnév esetén nem engedi második alkalommal ugyanazt felvenni, de nincs visszajelzés. Üres felhasználónévvel hasonló a helyzet. Miután a felhasználó felvett egy játékost, annak neve benne marad a szövegdobozban. A felvett játékosokat utólag nem lehet törölni, esetleges elírás vagy névváltozás esetén a szoftvert újra kell indítani.
 
+#### Javaslatok
+- A szoftver adjon visszajelzést hibaüzenetek, felugró ablakok formájában.
+- Legyen megjelölve a minimum és maximum játékosszám.
+- Felvétel után törlődjön a játékos neve az inputból.
+- Lehessen játékost törölni.
+
+### Játékpálya
+
+#### Tapasztalat
+- Nem egyértelmű a mezők színkódolása.
+- A mezőhatárok inkább útvonalaknak látszanak.
+- A mezőhatárok nem egyértelműek.
+
+#### Javaslatok
+- A mezők típusa legyen egyértelműbb. Például kis rajzokkal, mintákkal.
+
+### Kezelőfelület
 
 
 
