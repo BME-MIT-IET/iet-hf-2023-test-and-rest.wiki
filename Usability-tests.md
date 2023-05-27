@@ -14,6 +14,19 @@ Ezzel szemben, mivel csak a forráskód elérhető, minden felhasználó magéé
 #### Javaslatok
 Az egyszerű indítás miatt javasoljuk, hogy egy jar file-t tegyenek közzé a legfrissebb stabil verzióval, ezzel elkerülve a fordítás nehézségeit. A forrásfájlok láttán az egyszerű felhasználó megijedhet, és fennáll a veszélye, hogy inkább a konkurencia termékét választja.
 
+## Szoftver
+
+### Főmenü
+#### Tapasztalat
+Az ablak fix méretű, nem állítható, és ráadásul az is zavaró, hogy nem fullscreenben van. A fix méret pixelben van megadva, tehát egy nagy (>=4k) felbontású kijelzőn nem is olvashatók a szövegek. A menü kezelése egyértelmű, a felhasználó nem zavarodik meg a túl sok funkció láttán. A design minimális. 
+
+#### Javaslat
+Az ablak mérete legyen állítható, és a vezérlők és a szöveg mérete skálázódjon az ablak nagyításával.
+
+### asd
+
+
+
 
 
 
