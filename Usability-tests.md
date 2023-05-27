@@ -91,14 +91,14 @@ A szoftver forráskódja elérhető githubon, publikus repositoryban. A letölt�
 - Inkább csak egy igen/nem opció legyen a dialógusban.
 - Üres mező esetén ne 0 nyersanyag,m hanem semmi ne jelenjen meg.
 
-#### Craft
+### Craft
 #### Tapasztalat
 - Nem derül ki, hogy ki, hogy egy felvett genetikai kód lekraftolásához mennyi nyersanyag szükséges.
 
 #### Javaslatok
 - Craftolás előtt jelenjen meg, hogy mennyi nyersanyag szükséges.
 
-#### Rob
+### Rob
 #### Tapasztalat
 - Nem tudjuk, hogy kit lehet kirabolni. (Nem látszik az ágensek hatása egyáltalán)
 
