@@ -89,6 +89,7 @@ A szoftver forráskódja elérhető githubon, publikus repositoryban. A letölt�
 
 #### Javaslatok
 - Inkább csak egy igen/nem opció legyen a dialógusban.
+- A genetikai kódnak is legyen inventory ablaka.
 - Üres mező esetén ne 0 nyersanyag,m hanem semmi ne jelenjen meg.
 
 ### Craft
@@ -106,12 +107,11 @@ A szoftver forráskódja elérhető githubon, publikus repositoryban. A letölt�
 - Legyen egyértelmű a rabolható játékos, ne kelljen rápróbálni minden alkalommal.
 
 ## Általános megfigyelések
-- 
-
-## Összegzés
-
-
-
+- A játék állapota nem látszik, nem tudjuk a mezők tartalmát, a játékosokon lévő aktív ágenseket.
+- Nincs visszajelzés az egyes műveletek eredményéről.
+- Látszólag a felület megenged olyan műveleteket, maik egyébként tilosak (pl. két lépés egy körben). Ezeket nem hajtja végre ténylegesen, de nem tiltja le a vezérlőket.
+- Nehézkes a játék irányítása, a játékmenet végén a véletlenszerű lépés miatt nagyon nehéz a megfelelő genetikai kód mezőjét megtalálni, unalmassá válik.
+- Sokáig tart egy játék, és a játék állapotát nem lehet elmenteni. A mai felhasználóknak nincs ennyi ideje egyben végigjátszani.
 
 
 
