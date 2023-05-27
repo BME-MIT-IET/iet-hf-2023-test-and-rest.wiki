@@ -45,6 +45,44 @@ Az ablak a főmenühöz hasonlóan nem állítható méretű. A szoftver kevés 
 
 ### Kezelőfelület
 
+#### Tapasztalat
+
+- Megzavarja a felhasználókat.
+- A karakter/aktuális játékos megjelenítése félrevezető.
+- A karakter inventory-ja megtévesztő. Nem egyértelmű, hogy az aktuális mező tartalmát látjuk rajta vagy tényleg a karakter felvett tárgyait.
+- Aránytalan a gombok mérete: az action gombok túlzott méretűek, a szövegek nagyon kicsik. Az inventory fülei is nehezen kattinthatóak a kicsi méret miatt.
+- Az "aminoacid" színe megegyezik az egyik mezőtípus színével. Ez arra ad gyanút, hogy ezen a mezőn lehet aminoacidot felvenni. De akkor hol lehet nukleotidot?
+
+#### Javaslatok
+
+- Jobban legyenek csoportosítva a kezelőszervek. Különüljenek el egyértelműbben az egységek.
+
+## Akciók
+
+- Nem derül ki egyértelműen, hogy hányszor lehet az egyes lépéseket elvégezni. Nem minden gomb sötétedik el használat után. (A dialógus ablak csak az "ok" gombra tiltja le az akció gombját a kör hátralévő részére, bezárás hatására nem.)
+
+### Move
+- 
+
+- 
+
+### Touch
+- Nem egyértelmű, hogy lehet-e passzolni (csak a dialógus bezárásával).
+- A genetikai kódok felvétel után nem jelennek meg sehol.
+
+- Inkább csak egy igen/nem opció legyen a dialógusban.
+
+#### Craft
+- Nem derül ki, hogy ki, hogy egy felvett genetikai kód lekraftolásához mennyi nyersanyag szükséges.
+
+- Craftolás előtt jelenjen meg, hogy mennyi nyersanyag szükséges.
+
+#### Rob
+- 
+
+- 
+
+
 
 
 
