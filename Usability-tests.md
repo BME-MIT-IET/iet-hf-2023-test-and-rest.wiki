@@ -4,7 +4,7 @@
 
 ### Letöltés
 #### Tapasztalat:
-A szoftver forráskódja elérhető githubon, publikus repositoryban. A letöltéshez szükséges egy git kliens, mellyel nem feltétlne rendelkezeik minden felhasznló. Ezen kívül a teljes forráskóds elérhető zip formátumban, mely egyszerűbbne letölthető.
+A szoftver forráskódja elérhető githubon, publikus repositoryban. A letöltéshez szükséges egy git kliens, mellyel nem feltétlen rendelkezik minden felhasználó. Ezen kívül a teljes forráskód elérhető zip formátumban, mely egyszerűbben letölthető.
 
 ### Telepítés
 #### Tapasztalat
