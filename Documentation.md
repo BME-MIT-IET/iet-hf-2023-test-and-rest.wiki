@@ -14,6 +14,10 @@ A sonarcloud implementálását nem lokális formában, hanem githubon keresztü
 A hibák javítása után eltűntek a bugok:
 ![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/bb4e4d86-813b-42ee-b271-f344e0ed8ee4)
 
+A SonarCloud még hibának írta, a Security Hotspot-okat, ezeket is javítottuk az [Issue](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/issues/27) a hiba javításához. [Pull Request](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/pull/28)
+A hibák javítása után eltűntek a Security Hotspot hibák:
+![Képernyőkép 2023-05-28 101812](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/100281589/fca2d1ed-cdce-40fc-a1aa-12b8fd8e0f8f)
+
 
 Manuális github átvizsgáláshoz a [Game.java](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/blob/main/src/components/utils/Game.java) file-t választottam. 
 
