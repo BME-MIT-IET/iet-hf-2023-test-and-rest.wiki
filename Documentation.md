@@ -79,4 +79,5 @@ Az általunk elvégzett manuális tesztek az alábbi táblázatban találhatóak
 Minden dolog manuális tesztelése, egy ekkora projekt esetében több napot venne igénybe, így csak az általunk választott pár dologra végeztük el a teszteket. Az általunk elvégzett manuális tesztek eredménye minden esetben pozítiv volt, de a manuális tesztelés sorrán néhány dolog megjelenítése nem volt egyértelmű, ezt egy éles projekt esetében jeleznénk a fejlesztők felé, hogy legyen javítva:
 * számomra nagyon zavaró volt, hogy rengeteg felugró ablakkal volt minden megoldva, ami a felhasználó számára nem kényelmes
 * a gombok akkor is aktívnak mutatkoznak, mikor nem lehet semmi Craftolni, Rob, így a felhasználónak fölöslegesen kell megnyomni a gombot, majd a visszajelzést elolvasni, szerintem jobb lenne, ha a gomb halványan jelene meg, mikor nem tudja a felhasználó az adott funkciót használni, mivel nincs elég nyersanyaga vagy nem áll a mezőn másik játékos
+
 A manuális tesztek sorrán vannak, olyan funkciók, amiket nagyon nehéz szinte lehetettlen tesztelni, mivel nagyon kis valószínúséggel következik be, ilyen a medve vírus megszerzésének tesztelése.
