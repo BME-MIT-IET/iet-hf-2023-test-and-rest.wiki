@@ -52,6 +52,7 @@ A javításokat elvégeztem +220 sor módosítása után, ezzel **növelve az el
 
 ### Manuális tesztek
 
+Az általunk elvégzett manuális tesztek az alábbi táblázatban találhatóak:
 
 | ID | Test Case | Testing Steps | Expected Result | Status | Actual Result | Comments |
 |--- | --- | --- | --- | --- | --- | --- |
