@@ -52,12 +52,6 @@ A javításokat elvégeztem +220 sor módosítása után, ezzel **növelve az el
 
 ### Manuális tesztek
 
-Manuális teszt tervek:
-* Játék indítása
-* Felhasználó hozzáadása
-* Tapogatás
-* Lépés
-
 
 | ID | Test Case | Testing Steps | Expected Result | Status | Actual Result | Comments |
 |--- | --- | --- | --- | --- | --- | --- |
@@ -80,7 +74,3 @@ Manuális teszt tervek:
 | 17 | Eszköztár megnézése 4 | Rákattintunk az Active mezőre | Megjelennek az aktív hatások (ha vannak) | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/6c4e3359-45c9-453c-a775-2c68d3b144cf)
 | 18 | Kör továbbadása | Játék menet során Pass gomb megnyomása | A következő karakter lesz aktív, megváltozik a current player neve és az alakja és színe a bábúnak a jobb oldali panelen. | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/4b2e5231-f7d8-4c13-87bd-782cf5305bb3)
 | 19 | Rablás egy mezőn álló játékosokkal | Játék közben rányomunk a Rob gombra úgy hogy egy másik karakter is a mezőn áll. | Megjelenik a rablás sikerességét leíró üzenet. | Passed |![kép](https://github.com/BME-MIT-IET/iet-hf-2023-test-and-rest/assets/65022765/2802fb0f-e88e-4959-be95-b5d6a97895bc)
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
